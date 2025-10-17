@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>crud</title>
+    <link rel="stylesheet" href="./crud.css" >
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>cruds</h1>
+        <p>create read update delete search</p>
+      </div>
+      <form>
+        <input type="text" placeholder="Title" id="title"/>
+        <div class="calculateprice">
+          <input onkeyup="calcprice()" type="number" min="0" placeholder="price" id="price"/>
+          <input onkeyup="calcprice()" type="number" min="0" placeholder="taxes" id="taxes" />
+          <input onkeyup="calcprice()" type="number" min="0" placeholder="ads" id="ads"/>
+          <input onkeyup="calcprice()" type="number" min="0" placeholder="discount" id="discount"/>
+          <span id="total">total:</span>
+        </div>
+        <input type="number" placeholder="count" id="count">
+        <input type="text" placeholder="category" id="category">
+        <button id="create-btn">create</button>
+        <input type="text" placeholder="search" id="search">
+        <div class="btn-search">
+            <button onclick="searchmode(this.id)" id="searchtitle">search by title</button>
+            <button onclick="searchmode(this.id)" id="searchcategory">search by category</button>
+        </div>
+        <button id="deleteall"></button>
+
+
+      </form>
+      <table >
+  <tr>
+    <th>id</th>
+    <th>title</th>
+    <th>price</th>
+    <th>taxes</th>
+    <th>ads</th>
+    <th>discount</th>
+    <th>total</th>
+    <th>category</th>
+    <th>update</th>
+    <th>delete</th>
+  </tr>
+<tbody id="table">
+
+</tbody>
+ 
+
+  
+
+ 
+
+  
+</table>
+    </div>
+    <script src="./cruds.js"></script>
+  </body>
+</html>

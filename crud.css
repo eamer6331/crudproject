@@ -1,0 +1,127 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(0, 0, 0, 0.671);
+
+}
+.container{
+    height: 100vh;
+    color:white;
+    width:80%;
+    margin: auto;
+
+}
+.header{
+    text-align: center;
+    text-transform: uppercase;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+form input{
+    background-color: rgb(41, 41, 41);
+    border: none;
+    outline: none;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+    color:white;
+}
+input[placeholder="Title"],
+input[placeholder="count"],
+input[placeholder="category"],
+input[placeholder="search"]
+ {
+  width: 100%;
+}
+.calculateprice{
+   width:100%; 
+   
+}
+.calculateprice input{
+   width:20%;
+  
+}
+span{
+    background-color: red;
+    padding:5px;
+}
+button{
+   
+    width:100%;
+    margin-bottom: 10px;
+    color:white;
+    background-color: blueviolet;
+    border:none;
+    padding:5px 0px;
+    outline: none;
+    border-radius: 20px;
+    text-transform: capitalize;
+    cursor:pointer;
+
+}
+#deleteall{
+    display:none
+}
+
+.btn-search{
+    display: flex;
+    gap:30px;
+
+}
+table {
+ width:100%; 
+ text-transform: uppercase;
+ font-family: sans-serif;
+ 
+ 
+
+}
+tr th{
+ font-size:13px; 
+ text-align: center;
+   
+}
+tr td{
+    font-size: 11px;
+    text-align: center;
+}
+td{
+    
+    
+     padding:10px;
+    
+}
+@media screen and (max-width:768px){
+    .container{
+width:100%;
+margin: 0px;
+    }
+    form{
+      padding:0px 20px;  
+    }
+    /*.header,form{
+        
+        padding:0px 20px;
+
+    }*/
+    table{
+        border-spacing: 2px;
+        padding:0px 10px;
+        margin: auto;
+    }
+    tr th{
+ font-size:10px; 
+ text-align: center;
+   
+}
+tr td{
+    font-size: 9px;
+    text-align: center;
+}
+    td{
+        padding: 1px;;
+    }
+}
